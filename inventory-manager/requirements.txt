@@ -1,0 +1,5 @@
+Tkinter
+pandas
+sqlite3
+reportlab
+tkcalendar
