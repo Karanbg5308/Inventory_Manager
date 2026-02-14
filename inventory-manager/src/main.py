@@ -6,6 +6,8 @@ def main():
     root = Tk()
 
     # --- To disable login for testing, uncomment the block below ---
+
+    # Hello Guys
     root.title("Inventory Manager")
     InventoryWindow(root)
     
